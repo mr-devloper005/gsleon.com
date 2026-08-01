@@ -400,9 +400,7 @@ function BookmarkDetailDossier({ post, related }: { post: SitePost; related: Sit
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
           <div className="border border-[var(--tk-line)] bg-black p-6 text-white">
             <Globe2 className="h-6 w-6 text-[var(--tk-accent)]" />
-            <p className="mt-5 text-xs font-medium uppercase tracking-[0.22em] text-white/55">Resource card</p>
-            <h2 className="editable-display mt-3 text-2xl font-medium leading-tight">{post.title}</h2>
-            <p className="mt-4 break-words text-sm leading-6 text-white/62">{domain}</p>
+           
             {website ? (
               <Link href={website} target="_blank" rel="noreferrer" className="mt-6 inline-flex h-[50px] w-full items-center justify-center gap-2 bg-white px-5 text-sm font-medium text-black transition hover:-translate-y-0.5 hover:bg-[var(--tk-accent)] hover:text-white">
                 Visit resource <ExternalLink className="h-4 w-4" />
